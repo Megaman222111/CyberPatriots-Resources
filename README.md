@@ -2,7 +2,7 @@
 
 This pile of useful resources was used by me (**Megh Mistry**), from when I just started competing in **CyberPatriots (Team Zeus)** to when I became captain of my team (**Poseidon**) and ranked **3rd in Canada** for **CyberTitan** (the Canadian finals for CyberPatriots).
 
-I competed for **Windows 10/11** and **Windows Server**
+I competed for **Windows 10/11** and **Windows Server**.
 
 These resources were used from **2021–2025** when I participated in CyberPatriots and CyberTitan.
 
