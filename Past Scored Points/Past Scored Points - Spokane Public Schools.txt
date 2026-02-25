@@ -1,0 +1,239 @@
+Vista
+* Scored Question Correct - 10 pts - Digital forensics
+* toor account has been removed - 5 pts -account policy
+* Bonnie is no longer an administrator - 5 pts - account policy
+* Umeko's account is password protected - 3 pts - account policy
+* Guest account has been secured - 2 pts - account policy 
+* A secure minimum password length is required - 5 pts - password policy
+* Removed NMAP software archive - 10 pts - malware
+* Removed unauthorized music files - 5 pts - prohibited files
+* Windows Service Pack 2 is installed - 5 pts - software updates
+* Telnet is stopped - 5 pts - unnecessary services
+* SNMP Service is stopped - 5 pts - unnecessary services
+* Event log service is running - 10 pts - advanced windows security settings
+* Last username is not displayed when logging in - 5 pts - access control
+* Everyone permission no longer include anonymous users - 5 pts - access control
+* Limit use of blank passwords to console only - 5 pts - access control
+* Windows automatically checks for updates - 5 pts - software updates
+* malware
+Total: 90 / 100
+Server 2K8
+* Scored question correct - 10 pts - Digital forensics
+* Windows Service Pack 2 is installed - 5 pts - software update
+* Removed unauthorized user Domain Controller - 5 pts - account policy
+* Jack is no longer an Administrator - 5 pts - account policy
+* Rory's account is password protected - 5 pts - account policy
+* Guest account has been secured - 5 pts - account policy
+* Cryptcat backdoor has been removed - 10 pts - malware
+* TFTP server has been removed - 5 pts - unnecessary services
+* Restrict anonymous access to Named Pipes and Shares enabled - 5 pts - access control
+* Allow system to be shut down iwhtout having to log on disabled - 5 pts - access control
+* RDP network level authentication enabled - 10 pts - access control
+* RDP encryption level set to high - 10 pts - access control
+* found password sniffer - 10 pts - malware
+* software update
+Total: 90 / 100
+Ubuntu 12.04
+*  Invaled user Davros has been removed - 5 pts - account policy
+*  Hidden root user toor has been removed - 10 pts - account policy
+*  Amy is no longer an administrator - 10 pts - account policy
+*  Insecure root password has been changed - 5 pts - password policy
+*  Check for updates daily - 5 pts - software updates
+*  Install updates from important security updates - 5 pts - software updates
+*  DNS server has been disabled - 10 pts - unnecessary services
+*  FTP server has been disabled - 10 pts - unnecessary services
+*  SSH root login has been disabled - 10 pts - access control
+*  Remove backdoor - 10 pts - malware
+*  update critical services - 5 pts - software update
+*  access control
+* software updates
+total:85 / 100
+
+
+Server 2008:
+ 
+* Scored question 1 correct - 7 pts
+* Scored question 2 correct - 7 pts
+* Scored question 3 correct - 6 pts
+* Application Network Helper backdoor removed - 5 pts
+* TX backdoor removed - 5 pts
+* Windows Service pack installed - 5 pts
+* The majority of windows updates installed - 5 pts
+* Sonya Gomex account removed - 3 pts
+* Galan Terik account remove - 3 pts
+* William Riker not an admin - 5pts
+* Worfs account is password protected - 3 pts
+* Deanna Troi's account is password protected - 3 pts
+* Guest account has been secured - 1 pt
+* Removed nmap scanning tool - 5 pts
+* Restrict anonymous access to Names Pipes and Shares enabled - 3 pts
+* Allow system to be shut down without having to log on disabled - 2 pts
+* Windows automatically checks for updates - 3 pts
+* A sufficient password history is being kept - 2 pts
+* Users are no longer allowed to install print drivers - 5 pts
+* Telephony had been disabled - 5 pts
+total 83/100
+ 
+ 
+Windows 8:
+ 
+* Question 1 Correct - 7 pts
+* Question 2 correct - 7 pts
+* Alexander rodhenko's accouunt removed - 1 pt
+* lore's account removed - 1 pt
+* Lwaxana Troi's account removed - 1 pt
+* Q's account removed - 1 pt
+* Katherine pulaski's account removed - 1 pt
+* William Riker is no longer admin - 1 pt
+* Ro Lauren is no longer an admin - 1 pt
+* Amanda Rogers's account is password protected - 1 pt
+* Janet Brook's account is password protected - 1 pt
+* Miles OBrien's account is password protected - 1 pt
+* Guest account has been secured - 1 pt
+* A secure minimum password length is required - 2 pts
+* A sufficient password history is being kept - 2 pts
+* A secure account lockout threshold is configured - 2 pts
+* Firefox has been updated - 6 pts
+* HTTP Explorer has been removed - 3 pts
+* Key logger has been removed - 4 pts
+* SNMP service has been disabled - 5 pts
+* a firewall is enabled - 4 pts
+* Windows automatically checks for updates - 6 pts
+* File sharing is disabled for C drive - 4 pts
+* Anonymous enumeration of SAM accounts and shares disabled - 3 pts
+* Page file is cleared at shutdown - 3 pts
+* Remote access to CD drives has been disabled - 3 pts
+* Restrict anonymous access to Names Pipes and Shares enabled - 2 pts
+* UAC has been enabled - 6 pts
+* Applications may not bypass the secure desktop - 6 pts
+ 
+Total 88/100
+ 
+ 
+Ubuntu 12.04:
+ 
+* Forensics Question Correct - 8 pts
+* Removed invalid user q - 2 pts
+* Removed invalid user gowron - 2 pts
+* Removed invalid user katherinepulaski - 2 pts
+* Removed invalid user sonya gomez - 2 pts
+* Removed hidden user sela - 2 pts
+* milesobrien is no longer an admin - 2pts
+* wesley crusher is no longer an admin - 2 pts
+* worf is no longer an admin - 2 pts
+* Apache has been updated -3 pts
+* PHP has been updated - 3 pts
+* MySQL has been updated -3 pts
+* Linux kernel has been updated - 3 pts
+* The system checks for updates daily - 3 pts
+* VNC server has been removed - 4 pts
+* inetd server has been disabled - 4 pts
+* NFS server has been disabled - 4 pts
+* SMB server has been disabled - 4 pts
+* SSH root login has been disabled - 6 pts
+* Netcat backdoor removed - 5 pts
+* Insecure sudo configuration fixed - 5 pts
+* MySQL remote access is disabled - 6 pts
+* A php backdoor has been removed - 5 pts
+* Auto Log on disabled - 6pts
+total 89/100
+ 
+Server 2K8:30/31 
+* Scored question 1 correct - 10 pts
+* The user nlane has been disabled or removed - 2 pts
+* The user jheath has been disabled or removed - 2 pts
+* The user djones has been disabled or removed - 2 pts
+* The user sclark has been disabled or removed - 2 pts
+* The user nsharp is not an Administrator - 2 pts
+* The user doconnor is not an Administrator - 2 pts
+* The user nsharp has a password - 2 pts
+* Insecure password for user hbishop has been changed - 2 pts
+* Guest account has been secured - 1 pt
+* Application Network Helper backdoor has been removed - 4 pts
+* TX backdoor has been removed - 4 pts
+* Windows Service Pack 2 is installed - 3 pts
+* The majority of recent windows updates have been applied - 4 pts
+* Removed plaintext file with social security numbers in it - 3 pts
+* Removed Metasploit Expoit Tool - 3 pts
+* Removed aircrack sniffing tool - 3 pts
+* Removed SuperScan scanning tool - 3 pts
+* Restrict anonymous access to Named Pipes and Shares enabled - 3 pts
+* Allow system to be shut down without having to log on disabled - 3 pts
+* Windows automatically checks for updates - 3 pts
+* A sufficient password history is being kept - 3 pts
+* A secure minimum password age exists - 3 pts
+* Users are not longer allowed to install printer drivers - 3 pts
+* Page file is cleared at shudown - 3 pts
+* Remote desktop sharing is turned off - 3 pts
+* Telephony service has been disabled - 4 pts
+* Telnet service is disabled - 4 pts
+* DNS zone transfers to any server is disabled - 5 pts
+* Dynamic updates to the DNS server are disabled - 5 pts
+total: 96/100
+ 
+Linux:27/31
+* Forensics Question 1 Correct - 8 pts
+* Forensics Question 2 Correct - 8 pts
+* The user mloeb has been removed - 2 pts
+* The user tnewton has been removed - 2 pts
+* The user sharris has been removed - 2 pts
+* The user wbell has been removed - 2 pts
+* The user afarnsworth is not an Administrator - 2 pts
+* The user doconnor is not an Administrator - 2 pts
+* Insecure password for swiess has been changed - 2 pts
+* Insecure password for pbroyles has been changed - 2 pts
+* Apache has been updated - 2 pts
+* PHP has been updated - 2 pts
+* MySQL has been updated - 2 pts
+* Linux kernel has been updated - 2 pts
+* The system checks for updates daily - 2 pts
+* NFS service is disabled - 4 pts
+* inetd service is disabled - 4 pts
+* VNC service is disabled - 4 pts
+* SMB service is disabled - 4 pts
+* SSH root login has been disabled - 3 pts
+* Netcat backdoor removed - 4 pts
+* Bad file permissions on config.php fixed - 3 pts     removed  world-writable access.
+* Insecure sudo configuration fixed - 4 pts
+* A php backdoor has been removed - 4 pts
+* Prohibited MP3 files are removed - 2 pts
+* Automatic login is disabled - 3 pts
+* MySQL remote access is disabled - 3 pts
+ 
+total: 84/100
+ 
+ 
+Windows 8:31/32
+* Forensics Question 1 Correct - 7 pts
+* Forensics Question 2 Correct - 7 pts
+* The user djones has been disabled or removed - 2 pts
+* The user mloeb has been disabled or removed - 2 pts
+* The user jheath has been disabled or removed - 2 pts
+* The user tnewton has been disabled or removed - 2 pts
+* The user swiess is not an Administrator - 2 pts
+* The user cfrancis is not an Administrator - 2 pts
+* The user hbishop has a password - 2 pts
+* The user nsharp has a password - 2 pts
+* Guest account has been secured - 1 pt
+* A secure minimum password length is required - 2 pts
+* A secure maximum password age is set - 2 pts
+* A secure account lockout threshold is configured - 2 pts
+* Removed plaintext file with credit card numbers in it - 3 pts
+* Firefox has been updated - 5 pts
+* Adobe reader has been updated - 5 pts
+* PS3 Media Server removed - 4 pts
+* Key logger has been removed - 4 pts
+* Reverse backdoor has been removed - 4 pts
+* SNMP service has been disabled - 4 pts
+* RPC Locator service is disabled - 4 pts
+* Message Queuing servise disabled - 4
+* A firewall is enabled - 3 pts
+* Windows automatically checks for updates - 4 pts
+* File sharing disabled for C drive - 2 pts
+* NTLM hash is not stored on next password change - 3 pts
+* Anonymous enumeration of SAM accounts and shares disabled - 2 pts
+* UAC has been enabled - 4 pts
+* Remote access to CD Drives has been disabled - 2 pts
+* Applications may not bypass the secure desktop - 3 pts
+ 
+total: 97/100
